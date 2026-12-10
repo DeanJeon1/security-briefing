@@ -1,0 +1,286 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>정보보안 브리핑 2026-12-11(금)</title><style>
+:root{--bg:#fafafa;--fg:#1a1a1a;--muted:#6b6b6b;--line:#e6e6e6;--link:#1f4fd1;--sel:#fff6cc;--kakao:#fee500}
+@media (prefers-color-scheme:dark){:root{--bg:#141414;--fg:#ececec;--muted:#9a9a9a;--line:#2a2a2a;--link:#8fb0ff;--sel:#3a3416}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);
+font:16px/1.5 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif}
+main{max-width:640px;margin:0 auto;padding:20px 16px 96px}
+h1{font-size:20px;margin:0 0 2px}header p{margin:0 0 12px;color:var(--muted);font-size:13px}
+ol{list-style:none;margin:0;padding:0}
+li{display:flex;gap:10px;align-items:flex-start;padding:12px 4px;border-top:1px solid var(--line)}
+li.on{background:var(--sel)}
+input[type=checkbox]{width:22px;height:22px;margin:2px 0 0;flex:none;accent-color:#1f4fd1}
+.no{color:var(--muted);width:20px;text-align:right;flex:none;font-variant-numeric:tabular-nums}
+a{color:var(--link);text-decoration:none;font-weight:600}a:visited{color:var(--muted)}
+.m{display:block;color:var(--muted);font-size:12px;margin-top:2px}
+.bar{position:fixed;left:0;right:0;bottom:0;padding:10px 16px calc(10px + env(safe-area-inset-bottom));
+background:var(--bg);border-top:1px solid var(--line);display:flex;gap:12px;align-items:center;justify-content:center}
+.bar span{color:var(--muted);font-size:14px}
+.bar button{font:inherit;font-weight:700;border:0;border-radius:10px;padding:10px 18px;background:var(--kakao);color:#191919}
+.bar button:disabled{opacity:.4}
+.ord{flex:none;min-width:22px;height:22px;margin-top:2px;border-radius:11px;background:#1f4fd1;color:#fff;
+font-size:13px;font-weight:700;text-align:center;line-height:22px}.ord:empty{display:none}
+body.view .pick,body.view .ord,body.view .bar{display:none}body.view main{padding-bottom:24px}
+html.picking main,html.picking .bar{visibility:hidden}
+html.picking body::before{content:'불러오는 중…';position:fixed;top:40%;left:0;right:0;text-align:center;color:var(--muted);font-size:14px}
+.bar .add{background:var(--line);color:var(--fg)}
+.del{flex:none;margin-left:auto;border:0;background:none;color:var(--muted);font-size:16px;padding:2px 6px}
+.dlg{position:fixed;inset:0;background:rgba(0,0,0,.45);display:flex;align-items:center;justify-content:center;padding:16px;z-index:10}
+.dlg[hidden]{display:none}
+.dlg>div{width:100%;max-width:560px;background:var(--bg);border-radius:14px;padding:16px}
+.dlg h2{font-size:17px;margin:0 0 4px}.dlg p{margin:0 0 10px;color:var(--muted);font-size:13px}
+.dlg textarea{width:100%;height:45vh;font-family:inherit;font-size:14px;line-height:1.4;padding:10px;border:1px solid var(--line);border-radius:10px;
+background:var(--bg);color:var(--fg);resize:vertical}
+.dlg .pw{width:100%;margin-top:8px;font:inherit;font-size:15px;padding:10px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--fg)}
+.dlg .pw[hidden]{display:none}
+.dlg .msg{color:#d33;font-size:13px;min-height:18px;margin:6px 0 0}
+.dlg .row{display:flex;gap:8px;justify-content:flex-end;margin-top:8px}
+.dlg button{font:inherit;font-weight:700;border:0;border-radius:10px;padding:10px 18px}
+.dlg .cancel{background:var(--line);color:var(--fg)}.dlg .ok{background:#1f4fd1;color:#fff}
+</style><script>if(/[?&]pick=/.test(location.search))document.documentElement.classList.add("picking")</script></head><body><main><header><h1>🔐 정보보안 주요 언론보도</h1><p>2026-12-11(금) · 12/10 19:00~07:00 · 후보 30건 · 공유할 기사를 체크하세요</p></header><ol><li><input type="checkbox" class="pick" aria-label="공유할 기사 선택"><span class="ord"></span><span class="no">1</span><div><a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTFB1VzBVQmZLS1otRFFSUk9oNXRMRkFZaVc3RXZFeTdaNGxBVTlHVy1VUGVFZU9iQ01EY3ZmcWM4aGJqOXRlal84S1pRVk9zWmdkYUFRU2RwX0lpQQ?oc=5">과기정통부, LG 계열사 침해사고 민관합동조사단 구성</a><span class="m">브릿지경제 · 12/10 20:05 · 관련 보도 23곳</span></div></li>
+<li><input type="checkbox" class="pick" aria-label="공유할 기사 선택"><span class="ord"></span><span class="no">2</span><div><a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE5GZFU3NjM4eGhPUUNNZ0dJcmppanROVEVhcHdhT3VHaV9YSnFLUWFyMGltdzhZYmtvVkFXTXFIVXFjTUlvOW02dUM2NWdrTDk3LWdJUzVPWmVPUWFfS3d4MQ?oc=5">美 사이버사령부 해킹당해…외국 적대세력 침입</a><span class="m">아시아경제 · 12/11 06:06 · 관련 보도 8곳</span></div></li>
+<li><input type="checkbox" class="pick" aria-label="공유할 기사 선택"><span class="ord"></span><span class="no">3</span><div><a href="https://news.google.com/rss/articles/CBMieEFVX3lxTE1zVzVaMTNydTFiYXJ6S2Z3NVA3cXFqWFB5ejh6VTg0Z3JVQ2ttYnJLaU05TF9HbnZNeDN5NUxUd0x3akhqUERWdHU4b2JSaHlzcnRQVWt6bDNweXpYcGtqNVdYRVkxV2I4bkdXRnNReURUX0pDVi1IY9IBeEFVX3lxTFBUMF9fTlBDN0hlUE80RWNQbXlmNXl6THAybWM4UDZubjJoTWt5QllmcEY2SnoxbHBrV0JuZ0djVDd5Ql9fZnF0QlJSTmQ1X2dVUUh1LWR6V3JJOXhYWkRITElpOVBtc1JGTlJfZ2otVHRFUVNhZXd0MQ?oc=5">롯데온, 회원 714만 명 개인정보 유출‥플랫폼 보안 부실 잇따라</a><span class="m">MBC 뉴스 · 12/10 20:36 · 관련 보도 4곳</span></div></li>
+<li><input type="checkbox" class="pick" aria-label="공유할 기사 선택"><span class="ord"></span><span class="no">4</span><div><a href="https://news.google.com/rss/articles/CBMiakFVX3lxTE5lN3dhN3JGTEFnb1VmaWdtXzZ3ckp1eGp3Snd5bXFxVDhaSUdRSTAxODdtT0t5VHRPZWIzM05Sck5WRFI1ZC00ZEJzcVc0T1ZIZHo5UG0zQkR5eURtS29FTDdMSlozWkVhelE?oc=5">한국인터넷진흥원(KISA), &#x27;착한 해커&#x27; 412명 배출…화이트햇스쿨 제4기 졸업식 개최</a><span class="m">컨슈머타임스 · 12/11 02:34 · 관련 보도 3곳</span></div></li>
+<li><input type="checkbox" class="pick" aria-label="공유할 기사 선택"><span class="ord"></span><span class="no">5</span><div><a href="https://news.google.com/rss/articles/CBMidkFVX3lxTFBsdC1JeHlrUkdjMHB2Tm5CYVk2TDdTQ0ZSTjBFTFgwRW0zaWtvSTlqenNmMlVlR3hzNjBQVjlUMUJRN0dLZ1BHWXk1c1FibE5hR3dNbkJhSngwZzQxQmZoRkZSblNPQ0VINDFmMFF1b0FaaDR2blE?oc=5">[1211주요일정] 공격형 보안 기술 기반 정보보안 전문업체 엔키화이트햇 신규 상장 예정 등</a><span class="m">인포스탁데일리 · 12/11 06:00 · 관련 보도 2곳</span></div></li>
+<li><input type="checkbox" class="pick" aria-label="공유할 기사 선택"><span class="ord"></span><span class="no">6</span><div><a href="https://news.google.com/rss/articles/CBMib0FVX3lxTE5WOHFzS0xJR184T3hQbjdMaHBvb1Rmc2xBSmM3LVMtTm1lVnJBaGpCSThILWQtMFRUNmxoaENzSlNWT3ZfZHNHLTRMazBkZjZuZkV5ejQ2bEVaem51Wk9LNGQ2QUZyaDJkRTBFbHNuVdIBc0FVX3lxTFBWYTh4eEd0VUQxdG1vb0g1NzJueGZsUmRfMlFCa0hqYkZDbnFRY2lVbENaUExYS05HdXNLeDViMDd6aTJ6djJfZk5NMDFKX1lTcTJ4WlZmUjBnOUcxQXdpWlcwWHJzME4yeXhWZEZ0TXZ2MVU?oc=5">AI 동원한 사이버공격, 17개 주 실업수당 시스템 강타…9개 주 사이트 &#x27;먹통&#x27;</a><span class="m">시애틀코리안데일리 · 12/11 03:03 · 관련 보도 2곳</span></div></li>
+<li><input type="checkbox" class="pick" aria-label="공유할 기사 선택"><span class="ord"></span><span class="no">7</span><div><a href="https://news.google.com/rss/articles/CBMiSkFVX3lxTE0zVXdQOTVTdy1yR00yeUk0UlcxYTRQaGtNY0V6Vm1lTWVCRFJkOTgxUGl1NkxmZUxHdTdpM1NtOWtiT3UyUFVaMUh3?oc=5">마이크로소프트 12월 정기 패치, 취약점 1329개 수정·제로데이 2건 악용 확인</a><span class="m">뉴스N연합 · 12/10 22:44 · 관련 보도 2곳</span></div></li>
+<li><input type="checkbox" class="pick" aria-label="공유할 기사 선택"><span class="ord"></span><span class="no">8</span><div><a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE96VXFqOU9ydUxvckNIX0xvVGxHYTVpMUNMMDQ0enl5ZzhQYlJ0YU5iUGI5NmZrTElQYkNzWEZhWHEzQjJNdnVqZ2pBWlNnZVRDYUM4eUtOUUdndmtvTzRJSkhTY1lvdw?oc=5">UPA, 항만보안 우수사례 경진대회 &#x27;최우수&#x27;</a><span class="m">울산제일일보 · 12/10 21:59 · 관련 보도 2곳</span></div></li>
+<li><input type="checkbox" class="pick" aria-label="공유할 기사 선택"><span class="ord"></span><span class="no">9</span><div><a href="https://news.google.com/rss/articles/CBMijgFBVV95cUxOajM1S0h3MU5NMEd4NXM5cE9yZndMTmdjQl9Qblg4MWk3OUFwWlU1QmpxQUpscWRyQVVaY0s1dUNRbktPbDdwa0lWYUg4N0pLdmJkZThFc1FzMjVrSlBXMkxBbkZQVldkMFE0SkhMWExLT2o4NjNoZkZtX0RHQXl6ckw0ZUk5TjloeE9SQWN3?oc=5">중소 금융사 60억 털렸다…석 달 간 ‘약한 고리’ 해킹 47건</a><span class="m">국제신문 · 12/10 19:52 · 관련 보도 2곳</span></div></li>
+<li><input type="checkbox" class="pick" aria-label="공유할 기사 선택"><span class="ord"></span><span class="no">10</span><div><a href="https://news.google.com/rss/articles/CBMib0FVX3lxTE1YWTg2QW00UkxEc3h0N2RhY3VHLTU4SnZKWVJ6NXhwU3lGTV8yNE9fTlJ0eUJJcktnMHVFWHdxaTNDTFl2RU02cnBCWXY3cHN6bmNkR2R6eXRIdm9xdURXaUFYZlpIX2ZNQmhIUTV5Yw?oc=5">Columbus McKinnon, 사이버 보안 사고 보고…사업 운영에는 영향 없어</a><span class="m">Investing.com 한국어 · 12/11 06:50</span></div></li>
+<li><input type="checkbox" class="pick" aria-label="공유할 기사 선택"><span class="ord"></span><span class="no">11</span><div><a href="https://news.google.com/rss/articles/CBMiZEFVX3lxTFBJOEtfWjRoY2ZERnloTzhfSFRvU2dfM0lfYk92dXgtYkZ5OWhfQUFMWjN1LUtoQXFGUXRUYkZnNGVaNkVpUFRqYll5UkhiQWZOdGw5RjFDWkN6ZFhOVExnYy15d1k?oc=5">SMR·사이버보안으로 바뀐 원자력 규제…원전 수출 새 기준은?</a><span class="m">에너지안전신문 · 12/11 06:32</span></div></li>
+<li><input type="checkbox" class="pick" aria-label="공유할 기사 선택"><span class="ord"></span><span class="no">12</span><div><a href="https://news.google.com/rss/articles/CBMidEFVX3lxTFBxTzJoSUpiWExKemFrOEFlSHVhcU9pT1B2clBDUG9tNlRNUHRxUW5xcmNsYi1TLXV1ckVXc2oxaU5TVzB4Uk5Kejctam41dkdtWmhwRlVjNG9ScHZ2dTE3cWtOYWJxbXRXX2s0MmxHWm1hTXZs?oc=5">산업계 잇단 사이버 피해 &#x27;초비상&#x27;…삼성SDS &#x27;AI 보안&#x27; 정조준</a><span class="m">파이낸셜포스트 · 12/11 06:30</span></div></li>
+<li><input type="checkbox" class="pick" aria-label="공유할 기사 선택"><span class="ord"></span><span class="no">13</span><div><a href="https://news.google.com/rss/articles/CBMic0FVX3lxTE9RT2FBUFZNQXVCeUFraVU2ZkxfNnpYN0J3WF8zX3JIWlQwWVpoS2EzaTZWSTVQRV9UVEdtQ19hWTJNcDAzQ2lRbkpNeWlmM2pCLXJxRTVMOUtwQjZqTXg2b1JabE5hb0NUOW1OYlB3QW5NaFk?oc=5">세일즈포스, 이스라엘 AI 보안 스타트업 노마 인수 추진</a><span class="m">디지털투데이 · 12/11 06:13</span></div></li>
+<li><input type="checkbox" class="pick" aria-label="공유할 기사 선택"><span class="ord"></span><span class="no">14</span><div><a href="https://news.google.com/rss/articles/CBMic0FVX3lxTE4tREpLNkoybjVyWkFHdDFTci1KOU8zREU3LWpudXNTdkRmZHpQdFltRXBjVjJReS1ITENiV0hPOUJJeDRlaUxCaXlJTi1EZHYzWTl5dG1iUmV3aHdSVVlNRndtY0o1ZUlaTnVzSnRtckNSaTg?oc=5">호주서 대형 해킹 잇따라...울워스·우정공사 등 수백만 명 정보 유출</a><span class="m">디지털투데이 · 12/11 06:08</span></div></li>
+<li><input type="checkbox" class="pick" aria-label="공유할 기사 선택"><span class="ord"></span><span class="no">15</span><div><a href="https://news.google.com/rss/articles/CBMiY0FVX3lxTE1tcE9jYTBsUS1WWnFROXozMmZldzVRZTFIcElCclk2dTl2STYyTzRBNzktb0txN0ZuV0JjeTFsXzhjay0wdVB0ZDZnNXNYQzBoTGw0OXNIbksxVHBwRUdYdDhuVQ?oc=5">클라우드 해킹 잇따르는데…정부 전산망, 민간 이전 확대 괜찮을까</a><span class="m">쿠키뉴스 · 12/11 06:00</span></div></li>
+<li><input type="checkbox" class="pick" aria-label="공유할 기사 선택"><span class="ord"></span><span class="no">16</span><div><a href="https://news.google.com/rss/articles/CBMigAFBVV95cUxPTF9PWnlsSnp4cDNzQ3JzbThmZE1ab3pWM0VPcnJtZzVqT3A3ZHJGYUEyU2FfRjByWFZVUEprR3lrSnp4TU95RHhVLXJITzVScXQ2TkxlU1JNem5rWW5VNkNzaXpiVUtMS1M0NGJKMUNhME1CUXJRcFdtamNMaWc1RQ?oc=5">파수AI “전례 없는 보안시장 대변혁…AI로 승부”</a><span class="m">이데일리 · 12/11 06:00</span></div></li>
+<li><input type="checkbox" class="pick" aria-label="공유할 기사 선택"><span class="ord"></span><span class="no">17</span><div><a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE5wNnNvdWszQ0xNZk5DQ2oxVEc2REVuUDlCekRiX1phWFRGektUNm5lRG13MmFvZVZGWkk2MlA4dk5feEpIZmtnQ3U5bXZ4REd2US1CYWJZQlViMUx0MTFuTNIBeEFVX3lxTE1xb2JoRGRxUnBnTUdzbWJ1cVdUeHJYckhjY0VydzZKdm4zbkZKMGphZU1raHdmenN6UXBQWGVmb01KQ05xc0w0TzZncVk1YmowTU10bWlEOU1uUl9tX1NEVVpvTkp1YThWSFpYS1Vockx1Rk45VEFEbQ?oc=5">한 달 새 3배 늘어난 전금·온투업 해킹 피해업체…추가 대책 통할까</a><span class="m">뉴시스 · 12/11 06:00</span></div></li>
+<li><input type="checkbox" class="pick" aria-label="공유할 기사 선택"><span class="ord"></span><span class="no">18</span><div><a href="https://news.google.com/rss/articles/CBMibkFVX3lxTFBzWkgyUjc4S0RncUhPUnNVVTdwcDVaWkJoYnJTaThSZk05cWVHUU9YWUV6NERoOTh2aUNRYV9POGJwOHJUSU1Tekx0WmQyTnlmeW9FWlNESGRzNjQ1R0FydUt4U2NmOFVBU1RQZEdR?oc=5">소버린월렛, 메인넷 양자보안으로 중기부 장관상 수상</a><span class="m">elec4 · 12/11 05:52</span></div></li>
+<li><input type="checkbox" class="pick" aria-label="공유할 기사 선택"><span class="ord"></span><span class="no">19</span><div><a href="https://news.google.com/rss/articles/CBMiZ0FVX3lxTE90MGZnMktxWkMyeUhEcXJlcGFVeEh0UnFkalkxbkF1S21xVnNTZlNDa1pnUGQ5bC05bnpTdzhmZ042V2VIbllfdXdMT1ZLU1BYUEFIc3JpUzBpUVctOENLSnQ0UkpqLW8?oc=5">이 대통령 &quot;10대 전략기술시설 보안점검…사이버공격 철통방어&quot;</a><span class="m">연합뉴스TV · 12/11 05:50</span></div></li>
+<li><input type="checkbox" class="pick" aria-label="공유할 기사 선택"><span class="ord"></span><span class="no">20</span><div><a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE5mc0hQR0hlbzd5MmJMVTA3bEpHNXlGZUlsT1lhb3B1ZmJrOWNCbVU2empZSFB6cGlQNFJtMDhsRkNKdWE1QWN2WVozYS1MMEJGY21UcnVLNW1QTXR6QUFuTGFHc1hSVGtOdWNrMnNPM2s?oc=5">유지보수망 뚫고 &#x27;몸값 흥정&#x27;까지…병원 랜섬웨어의 진화</a><span class="m">메디칼타임즈 · 12/11 05:30</span></div></li>
+<li><input type="checkbox" class="pick" aria-label="공유할 기사 선택"><span class="ord"></span><span class="no">21</span><div><a href="https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9DU1VMcXpLaERNa1BMM2ZtRmd0X0k5TU9LeDU0WjBwR1pEREhBdGZLbGpLeVRjd2lvaGViTkRJS1ROY0pfRHhRcXVqTG5LZEdMcFp2bFgwa2hwLUxrMkhkM213MFdDQzTSAWxBVV95cUxPRW9SaEhrX0lvOHJSNnFwOVV6ZG9sUnhrbml0aXR3OFJFM1RDRnh6VTJDaUNWVE1EQ21Va0prMy1kRndfbThlWmxtcXFyUjhOUjQ4UUVBb3dXb0NNRExRaXBFZm92U1dyaXhiQ1A?oc=5">&quot;과징금 과하다&quot; 개인정보위 상대 취소訴 1조원 육박</a><span class="m">머니투데이 · 12/11 05:03</span></div></li>
+<li><input type="checkbox" class="pick" aria-label="공유할 기사 선택"><span class="ord"></span><span class="no">22</span><div><a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE5DSHgxZmt4ZkZXQ25zMzVEbTd1VnI0ZFNRakdVYzdxWWNacmhsenRHLW9tVTZlbm5ZenBqNGl6SnJ1YUF5QXBVQ0E5cEpZcmJvalRuNUl5WEJwLXZuNHZQSdIBeEFVX3lxTE05czlydGpFelp1Y2k3NlFORkVRejl0WVd1RF9iaG9obWdBSFMzaHh2emRLT21FMVZtU3Z2MElXaXl4VU1vYTdVTGNEREJGQVoyWkc5SEM2R0JCczZKbEN4TVZHaG9BcFVWaC03Z0tCSmJXam45NV9iNA?oc=5">로봇·가상공장 도입 늘리는 K조선…해킹 불안에 &#x27;사이버 방패&#x27; 강화 총력</a><span class="m">뉴시스 · 12/11 05:00</span></div></li>
+<li><input type="checkbox" class="pick" aria-label="공유할 기사 선택"><span class="ord"></span><span class="no">23</span><div><a href="https://news.google.com/rss/articles/CBMidEFVX3lxTFBZVWVSbXNnRzI3cVI3OE5vcGc5NFZZcGRiTjc0VXVEWHNSWW94Tmk5dEJBRWZCUTliQ0FtQUlBZ2NIMDNsa0J2T2pFTUh3dDNJSE1xVmZZSXdfcHd0TFpfODZtdm1uLVA3M21sVVFWTzRMcU93?oc=5">울산 자동차부품 공급망, 사이버보안 인증 대응 본격화</a><span class="m">https://www.autoelectronics.co.kr/ · 12/11 04:55</span></div></li>
+<li><input type="checkbox" class="pick" aria-label="공유할 기사 선택"><span class="ord"></span><span class="no">24</span><div><a href="https://news.google.com/rss/articles/CBMid0FVX3lxTE03SzNSc29yMHQ4OTJqZk0xMDUyTnFFTHQ0cFptcVBnSWVqSWt1X3NBY3JYaWxrbkItbzkzd1JPRElqcHZfNmxiSkZYeEhZVk1qaUFXX0tPRGtfRjFieEkwcXlORXRPUnpHT0lUaVJUaGo4emp1MXY00gF3QVVfeXFMTTdLM1Jzb3IwdDg5MmpmTTEwNTJOcUVMdDRwWm1xUGdJZWpJa3Vfc0FjclhpbGtuQi1vOTN3Uk9ESWpwdl82bGJKRlh4SFlWTWppQVdfS09Ea19GMWJ4STBxeU5FdE9SekdPSVRpUlRoajh6anUxdjQ?oc=5">미국 군사기밀 지키는 사이버망 뚫렸다…안랩·싸이버원에 눈길가네</a><span class="m">핀포인트뉴스 · 12/11 04:54</span></div></li>
+<li><input type="checkbox" class="pick" aria-label="공유할 기사 선택"><span class="ord"></span><span class="no">25</span><div><a href="https://news.google.com/rss/articles/CBMiS0FVX3lxTE1SZ0VzSUhwTE5mT2RoRzBxb0RzVTNXM1l4WWFkS2NraFVpc1VqSlg3RU1JVzQwTnlncEllVnYyM2ZsZExLdFVHU2p1Zw?oc=5">orjson의 패치되지 않은 심각한 취약점</a><span class="m">GeekNews · 12/11 04:49</span></div></li>
+<li><input type="checkbox" class="pick" aria-label="공유할 기사 선택"><span class="ord"></span><span class="no">26</span><div><a href="https://news.google.com/rss/articles/CBMifEFVX3lxTE01a1gxTS1HcmVub0E1UTB1ZkM5U3RsbDB6VHBSYl9oZVpSVDc5OS1kME5lWGFKN3Q2dW1acURQV3VEc1doR1NkeU04M2Z4MmI1eXI4NmZ1eFNocVdPR1duN0ttSHU4S0tqa0ZnaHpjQjEzeHVhdHNJYk5TSUw?oc=5">인공지능은 전 세계적인 사이버 공격 위험을 증가시킨다.</a><span class="m">Vietnam.vn · 12/11 04:20</span></div></li>
+<li><input type="checkbox" class="pick" aria-label="공유할 기사 선택"><span class="ord"></span><span class="no">27</span><div><a href="https://news.google.com/rss/articles/CBMihgFBVV95cUxPa2xkU0tjMEpRM01oeXFJOS1kVWxYSFF0UFF2VjdHTEVQM0pfNjRZdDdQS1A1VFkwM3NqSkdzRzlnNGVHZlF1V2dIV2lsdVJqUk9DVEJuTTRidTduOFl6OUVlTnFOU20tZ29aaU5JZEJyVlBETDhJdFVtQUwtak5YX0RfYnZUdw?oc=5">AI 코딩이 엔지니어링 부서를 넘어 확산됐지만 보안 통제는 뒤처져 있다</a><span class="m">Unite.AI · 12/11 03:09</span></div></li>
+<li><input type="checkbox" class="pick" aria-label="공유할 기사 선택"><span class="ord"></span><span class="no">28</span><div><a href="https://news.google.com/rss/articles/CBMikwFBVV95cUxNbWRPYmwtT1FPUF9hOXYtTnRnRjNGQVVGTklDeHlkRHA3WWMzTVR2ejdCVWlvZDFVWjZjUjU5ZUtJS2VCNjR0SjdLV2xPR0hqeGdlbS15VjF5RjBpcUJRcGpmTGJ6SXk5Vy10cnZmc2RCeVpTQ1F3S1Btamtpd0VoZnVQcGNUakd3M1RpaGxRSWlBQ3M?oc=5">JanaWare 랜섬웨어: SoupDealer 백도어와 분석</a><span class="m">SOC Prime · 12/11 02:41</span></div></li>
+<li><input type="checkbox" class="pick" aria-label="공유할 기사 선택"><span class="ord"></span><span class="no">29</span><div><a href="https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB3SmFRSHFDVXVWbExPTDdic1FmejBVQVFwaUhDbzdoRFRMeWwzV2RHMmhmVlhoVWpnMEo2ZWljR01NbnZsUFR4empTcTFRb3NlbXU1WWpST3RQTDA4UnNLN0haWjA5aTTSAWxBVV95cUxQcU5FXzZKdVR2Qlc3M2NVNjNFaF9RZHNSanhMcE0xU0dpVkZMcEhlT0R5M1poRlZzUU1XdXpqWGVHR1pVQWpna0ZOOThLOVJLaV82cU1Eak9wZzJTSGZ2YTZ4Rmh5eU1pbWJLdkg?oc=5">KISA, 1200억 규모 사이버 특화 AI모델 연계사업 추진</a><span class="m">머니투데이 · 12/11 02:19</span></div></li>
+<li><input type="checkbox" class="pick" aria-label="공유할 기사 선택"><span class="ord"></span><span class="no">30</span><div><a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTE0zcmlOaUliSXJjbTd6anpYcUxqZXo1TVdxYkFTeGdSQlNxUlJYOXhWR014cG9hYUw5NXlIeFoxcTJncTRmc182VU15YUlRZHpEcGh0aFZn0gFWQVVfeXFMTTNyaU5pSWJJcmNtN3pqelhxTGplejVNV3FiQVN4Z1JCU3FSUlg5eFZHTXhwb2FhTDk1eUh4WjFxMmdxNGZzXzZVTXlhSVFkekRwaHRoVmc?oc=5">AI 에이전트, 모의 업무 취약점 악용…보고는 1.5%</a><span class="m">토큰포스트 · 12/11 02:08</span></div></li></ol></main><div class="bar"><span></span><button type="button" class="add">기사 추가하기</button><button type="button" class="share">카톡으로 공유</button></div><div class="dlg" hidden><div><h2>기사 추가하기</h2><p>번호·제목·주소가 담긴 목록을 그대로 붙여 넣으세요. 오늘 날짜로 저장됩니다.</p><textarea placeholder="1. 「기사 제목」 (출처)&#10;https://…"></textarea><input type="password" class="pw" placeholder="비밀번호 (처음 한 번만)" hidden><div class="msg"></div><div class="row"><button type="button" class="cancel">취소</button><button type="button" class="ok">추가</button></div></div></div><script id="data" type="application/json">{"key": "21f44df8d6801a2d7fce33c753dca716", "date": "2026-12-11(금)", "day": "2026-12-11", "store": "https://script.google.com/macros/s/AKfycbx797NCgxH_P_3AU5XpMKllObJx4db21gNZlutz0j0lQjiqFFlixKfTGtDjyrf0srAIdQ/exec", "title": "🔐 정보보안 브리핑 12/11(금)", "items": [{"t": "과기정통부, LG 계열사 침해사고 민관합동조사단 구성", "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB1VzBVQmZLS1otRFFSUk9oNXRMRkFZaVc3RXZFeTdaNGxBVTlHVy1VUGVFZU9iQ01EY3ZmcWM4aGJqOXRlal84S1pRVk9zWmdkYUFRU2RwX0lpQQ?oc=5", "s": "브릿지경제 · 관련 23곳"}, {"t": "美 사이버사령부 해킹당해…외국 적대세력 침입", "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5GZFU3NjM4eGhPUUNNZ0dJcmppanROVEVhcHdhT3VHaV9YSnFLUWFyMGltdzhZYmtvVkFXTXFIVXFjTUlvOW02dUM2NWdrTDk3LWdJUzVPWmVPUWFfS3d4MQ?oc=5", "s": "아시아경제 · 관련 8곳"}, {"t": "롯데온, 회원 714만 명 개인정보 유출‥플랫폼 보안 부실 잇따라", "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1zVzVaMTNydTFiYXJ6S2Z3NVA3cXFqWFB5ejh6VTg0Z3JVQ2ttYnJLaU05TF9HbnZNeDN5NUxUd0x3akhqUERWdHU4b2JSaHlzcnRQVWt6bDNweXpYcGtqNVdYRVkxV2I4bkdXRnNReURUX0pDVi1IY9IBeEFVX3lxTFBUMF9fTlBDN0hlUE80RWNQbXlmNXl6THAybWM4UDZubjJoTWt5QllmcEY2SnoxbHBrV0JuZ0djVDd5Ql9fZnF0QlJSTmQ1X2dVUUh1LWR6V3JJOXhYWkRITElpOVBtc1JGTlJfZ2otVHRFUVNhZXd0MQ?oc=5", "s": "MBC 뉴스 · 관련 4곳"}, {"t": "한국인터넷진흥원(KISA), '착한 해커' 412명 배출…화이트햇스쿨 제4기 졸업식 개최", "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5lN3dhN3JGTEFnb1VmaWdtXzZ3ckp1eGp3Snd5bXFxVDhaSUdRSTAxODdtT0t5VHRPZWIzM05Sck5WRFI1ZC00ZEJzcVc0T1ZIZHo5UG0zQkR5eURtS29FTDdMSlozWkVhelE?oc=5", "s": "컨슈머타임스 · 관련 3곳"}, {"t": "[1211주요일정] 공격형 보안 기술 기반 정보보안 전문업체 엔키화이트햇 신규 상장 예정 등", "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBsdC1JeHlrUkdjMHB2Tm5CYVk2TDdTQ0ZSTjBFTFgwRW0zaWtvSTlqenNmMlVlR3hzNjBQVjlUMUJRN0dLZ1BHWXk1c1FibE5hR3dNbkJhSngwZzQxQmZoRkZSblNPQ0VINDFmMFF1b0FaaDR2blE?oc=5", "s": "인포스탁데일리 · 관련 2곳"}, {"t": "AI 동원한 사이버공격, 17개 주 실업수당 시스템 강타…9개 주 사이트 '먹통'", "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5WOHFzS0xJR184T3hQbjdMaHBvb1Rmc2xBSmM3LVMtTm1lVnJBaGpCSThILWQtMFRUNmxoaENzSlNWT3ZfZHNHLTRMazBkZjZuZkV5ejQ2bEVaem51Wk9LNGQ2QUZyaDJkRTBFbHNuVdIBc0FVX3lxTFBWYTh4eEd0VUQxdG1vb0g1NzJueGZsUmRfMlFCa0hqYkZDbnFRY2lVbENaUExYS05HdXNLeDViMDd6aTJ6djJfZk5NMDFKX1lTcTJ4WlZmUjBnOUcxQXdpWlcwWHJzME4yeXhWZEZ0TXZ2MVU?oc=5", "s": "시애틀코리안데일리 · 관련 2곳"}, {"t": "마이크로소프트 12월 정기 패치, 취약점 1329개 수정·제로데이 2건 악용 확인", "u": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE0zVXdQOTVTdy1yR00yeUk0UlcxYTRQaGtNY0V6Vm1lTWVCRFJkOTgxUGl1NkxmZUxHdTdpM1NtOWtiT3UyUFVaMUh3?oc=5", "s": "뉴스N연합 · 관련 2곳"}, {"t": "UPA, 항만보안 우수사례 경진대회 '최우수'", "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE96VXFqOU9ydUxvckNIX0xvVGxHYTVpMUNMMDQ0enl5ZzhQYlJ0YU5iUGI5NmZrTElQYkNzWEZhWHEzQjJNdnVqZ2pBWlNnZVRDYUM4eUtOUUdndmtvTzRJSkhTY1lvdw?oc=5", "s": "울산제일일보 · 관련 2곳"}, {"t": "중소 금융사 60억 털렸다…석 달 간 ‘약한 고리’ 해킹 47건", "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOajM1S0h3MU5NMEd4NXM5cE9yZndMTmdjQl9Qblg4MWk3OUFwWlU1QmpxQUpscWRyQVVaY0s1dUNRbktPbDdwa0lWYUg4N0pLdmJkZThFc1FzMjVrSlBXMkxBbkZQVldkMFE0SkhMWExLT2o4NjNoZkZtX0RHQXl6ckw0ZUk5TjloeE9SQWN3?oc=5", "s": "국제신문 · 관련 2곳"}, {"t": "Columbus McKinnon, 사이버 보안 사고 보고…사업 운영에는 영향 없어", "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1YWTg2QW00UkxEc3h0N2RhY3VHLTU4SnZKWVJ6NXhwU3lGTV8yNE9fTlJ0eUJJcktnMHVFWHdxaTNDTFl2RU02cnBCWXY3cHN6bmNkR2R6eXRIdm9xdURXaUFYZlpIX2ZNQmhIUTV5Yw?oc=5", "s": "Investing.com 한국어"}, {"t": "SMR·사이버보안으로 바뀐 원자력 규제…원전 수출 새 기준은?", "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBJOEtfWjRoY2ZERnloTzhfSFRvU2dfM0lfYk92dXgtYkZ5OWhfQUFMWjN1LUtoQXFGUXRUYkZnNGVaNkVpUFRqYll5UkhiQWZOdGw5RjFDWkN6ZFhOVExnYy15d1k?oc=5", "s": "에너지안전신문"}, {"t": "산업계 잇단 사이버 피해 '초비상'…삼성SDS 'AI 보안' 정조준", "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBxTzJoSUpiWExKemFrOEFlSHVhcU9pT1B2clBDUG9tNlRNUHRxUW5xcmNsYi1TLXV1ckVXc2oxaU5TVzB4Uk5Kejctam41dkdtWmhwRlVjNG9ScHZ2dTE3cWtOYWJxbXRXX2s0MmxHWm1hTXZs?oc=5", "s": "파이낸셜포스트"}, {"t": "세일즈포스, 이스라엘 AI 보안 스타트업 노마 인수 추진", "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9RT2FBUFZNQXVCeUFraVU2ZkxfNnpYN0J3WF8zX3JIWlQwWVpoS2EzaTZWSTVQRV9UVEdtQ19hWTJNcDAzQ2lRbkpNeWlmM2pCLXJxRTVMOUtwQjZqTXg2b1JabE5hb0NUOW1OYlB3QW5NaFk?oc=5", "s": "디지털투데이"}, {"t": "호주서 대형 해킹 잇따라...울워스·우정공사 등 수백만 명 정보 유출", "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4tREpLNkoybjVyWkFHdDFTci1KOU8zREU3LWpudXNTdkRmZHpQdFltRXBjVjJReS1ITENiV0hPOUJJeDRlaUxCaXlJTi1EZHYzWTl5dG1iUmV3aHdSVVlNRndtY0o1ZUlaTnVzSnRtckNSaTg?oc=5", "s": "디지털투데이"}, {"t": "클라우드 해킹 잇따르는데…정부 전산망, 민간 이전 확대 괜찮을까", "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1tcE9jYTBsUS1WWnFROXozMmZldzVRZTFIcElCclk2dTl2STYyTzRBNzktb0txN0ZuV0JjeTFsXzhjay0wdVB0ZDZnNXNYQzBoTGw0OXNIbksxVHBwRUdYdDhuVQ?oc=5", "s": "쿠키뉴스"}, {"t": "파수AI “전례 없는 보안시장 대변혁…AI로 승부”", "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTF9PWnlsSnp4cDNzQ3JzbThmZE1ab3pWM0VPcnJtZzVqT3A3ZHJGYUEyU2FfRjByWFZVUEprR3lrSnp4TU95RHhVLXJITzVScXQ2TkxlU1JNem5rWW5VNkNzaXpiVUtMS1M0NGJKMUNhME1CUXJRcFdtamNMaWc1RQ?oc=5", "s": "이데일리"}, {"t": "한 달 새 3배 늘어난 전금·온투업 해킹 피해업체…추가 대책 통할까", "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5wNnNvdWszQ0xNZk5DQ2oxVEc2REVuUDlCekRiX1phWFRGektUNm5lRG13MmFvZVZGWkk2MlA4dk5feEpIZmtnQ3U5bXZ4REd2US1CYWJZQlViMUx0MTFuTNIBeEFVX3lxTE1xb2JoRGRxUnBnTUdzbWJ1cVdUeHJYckhjY0VydzZKdm4zbkZKMGphZU1raHdmenN6UXBQWGVmb01KQ05xc0w0TzZncVk1YmowTU10bWlEOU1uUl9tX1NEVVpvTkp1YThWSFpYS1Vockx1Rk45VEFEbQ?oc=5", "s": "뉴시스"}, {"t": "소버린월렛, 메인넷 양자보안으로 중기부 장관상 수상", "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBzWkgyUjc4S0RncUhPUnNVVTdwcDVaWkJoYnJTaThSZk05cWVHUU9YWUV6NERoOTh2aUNRYV9POGJwOHJUSU1Tekx0WmQyTnlmeW9FWlNESGRzNjQ1R0FydUt4U2NmOFVBU1RQZEdR?oc=5", "s": "elec4"}, {"t": "이 대통령 \"10대 전략기술시설 보안점검…사이버공격 철통방어\"", "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE90MGZnMktxWkMyeUhEcXJlcGFVeEh0UnFkalkxbkF1S21xVnNTZlNDa1pnUGQ5bC05bnpTdzhmZ042V2VIbllfdXdMT1ZLU1BYUEFIc3JpUzBpUVctOENLSnQ0UkpqLW8?oc=5", "s": "연합뉴스TV"}, {"t": "유지보수망 뚫고 '몸값 흥정'까지…병원 랜섬웨어의 진화", "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5mc0hQR0hlbzd5MmJMVTA3bEpHNXlGZUlsT1lhb3B1ZmJrOWNCbVU2empZSFB6cGlQNFJtMDhsRkNKdWE1QWN2WVozYS1MMEJGY21UcnVLNW1QTXR6QUFuTGFHc1hSVGtOdWNrMnNPM2s?oc=5", "s": "메디칼타임즈"}, {"t": "\"과징금 과하다\" 개인정보위 상대 취소訴 1조원 육박", "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9DU1VMcXpLaERNa1BMM2ZtRmd0X0k5TU9LeDU0WjBwR1pEREhBdGZLbGpLeVRjd2lvaGViTkRJS1ROY0pfRHhRcXVqTG5LZEdMcFp2bFgwa2hwLUxrMkhkM213MFdDQzTSAWxBVV95cUxPRW9SaEhrX0lvOHJSNnFwOVV6ZG9sUnhrbml0aXR3OFJFM1RDRnh6VTJDaUNWVE1EQ21Va0prMy1kRndfbThlWmxtcXFyUjhOUjQ4UUVBb3dXb0NNRExRaXBFZm92U1dyaXhiQ1A?oc=5", "s": "머니투데이"}, {"t": "로봇·가상공장 도입 늘리는 K조선…해킹 불안에 '사이버 방패' 강화 총력", "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5DSHgxZmt4ZkZXQ25zMzVEbTd1VnI0ZFNRakdVYzdxWWNacmhsenRHLW9tVTZlbm5ZenBqNGl6SnJ1YUF5QXBVQ0E5cEpZcmJvalRuNUl5WEJwLXZuNHZQSdIBeEFVX3lxTE05czlydGpFelp1Y2k3NlFORkVRejl0WVd1RF9iaG9obWdBSFMzaHh2emRLT21FMVZtU3Z2MElXaXl4VU1vYTdVTGNEREJGQVoyWkc5SEM2R0JCczZKbEN4TVZHaG9BcFVWaC03Z0tCSmJXam45NV9iNA?oc=5", "s": "뉴시스"}, {"t": "울산 자동차부품 공급망, 사이버보안 인증 대응 본격화", "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBZVWVSbXNnRzI3cVI3OE5vcGc5NFZZcGRiTjc0VXVEWHNSWW94Tmk5dEJBRWZCUTliQ0FtQUlBZ2NIMDNsa0J2T2pFTUh3dDNJSE1xVmZZSXdfcHd0TFpfODZtdm1uLVA3M21sVVFWTzRMcU93?oc=5", "s": "https://www.autoelectronics.co.kr/"}, {"t": "미국 군사기밀 지키는 사이버망 뚫렸다…안랩·싸이버원에 눈길가네", "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE03SzNSc29yMHQ4OTJqZk0xMDUyTnFFTHQ0cFptcVBnSWVqSWt1X3NBY3JYaWxrbkItbzkzd1JPRElqcHZfNmxiSkZYeEhZVk1qaUFXX0tPRGtfRjFieEkwcXlORXRPUnpHT0lUaVJUaGo4emp1MXY00gF3QVVfeXFMTTdLM1Jzb3IwdDg5MmpmTTEwNTJOcUVMdDRwWm1xUGdJZWpJa3Vfc0FjclhpbGtuQi1vOTN3Uk9ESWpwdl82bGJKRlh4SFlWTWppQVdfS09Ea19GMWJ4STBxeU5FdE9SekdPSVRpUlRoajh6anUxdjQ?oc=5", "s": "핀포인트뉴스"}, {"t": "orjson의 패치되지 않은 심각한 취약점", "u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1SZ0VzSUhwTE5mT2RoRzBxb0RzVTNXM1l4WWFkS2NraFVpc1VqSlg3RU1JVzQwTnlncEllVnYyM2ZsZExLdFVHU2p1Zw?oc=5", "s": "GeekNews"}, {"t": "인공지능은 전 세계적인 사이버 공격 위험을 증가시킨다.", "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE01a1gxTS1HcmVub0E1UTB1ZkM5U3RsbDB6VHBSYl9oZVpSVDc5OS1kME5lWGFKN3Q2dW1acURQV3VEc1doR1NkeU04M2Z4MmI1eXI4NmZ1eFNocVdPR1duN0ttSHU4S0tqa0ZnaHpjQjEzeHVhdHNJYk5TSUw?oc=5", "s": "Vietnam.vn"}, {"t": "AI 코딩이 엔지니어링 부서를 넘어 확산됐지만 보안 통제는 뒤처져 있다", "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPa2xkU0tjMEpRM01oeXFJOS1kVWxYSFF0UFF2VjdHTEVQM0pfNjRZdDdQS1A1VFkwM3NqSkdzRzlnNGVHZlF1V2dIV2lsdVJqUk9DVEJuTTRidTduOFl6OUVlTnFOU20tZ29aaU5JZEJyVlBETDhJdFVtQUwtak5YX0RfYnZUdw?oc=5", "s": "Unite.AI"}, {"t": "JanaWare 랜섬웨어: SoupDealer 백도어와 분석", "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbWRPYmwtT1FPUF9hOXYtTnRnRjNGQVVGTklDeHlkRHA3WWMzTVR2ejdCVWlvZDFVWjZjUjU5ZUtJS2VCNjR0SjdLV2xPR0hqeGdlbS15VjF5RjBpcUJRcGpmTGJ6SXk5Vy10cnZmc2RCeVpTQ1F3S1Btamtpd0VoZnVQcGNUakd3M1RpaGxRSWlBQ3M?oc=5", "s": "SOC Prime"}, {"t": "KISA, 1200억 규모 사이버 특화 AI모델 연계사업 추진", "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB3SmFRSHFDVXVWbExPTDdic1FmejBVQVFwaUhDbzdoRFRMeWwzV2RHMmhmVlhoVWpnMEo2ZWljR01NbnZsUFR4empTcTFRb3NlbXU1WWpST3RQTDA4UnNLN0haWjA5aTTSAWxBVV95cUxQcU5FXzZKdVR2Qlc3M2NVNjNFaF9RZHNSanhMcE0xU0dpVkZMcEhlT0R5M1poRlZzUU1XdXpqWGVHR1pVQWpna0ZOOThLOVJLaV82cU1Eak9wZzJTSGZ2YTZ4Rmh5eU1pbWJLdkg?oc=5", "s": "머니투데이"}, {"t": "AI 에이전트, 모의 업무 취약점 악용…보고는 1.5%", "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0zcmlOaUliSXJjbTd6anpYcUxqZXo1TVdxYkFTeGdSQlNxUlJYOXhWR014cG9hYUw5NXlIeFoxcTJncTRmc182VU15YUlRZHpEcGh0aFZn0gFWQVVfeXFMTTNyaU5pSWJJcmNtN3pqelhxTGplejVNV3FiQVN4Z1JCU3FSUlg5eFZHTXhwb2FhTDk1eUh4WjFxMmdxNGZzXzZVTXlhSVFkekRwaHRoVmc?oc=5", "s": "토큰포스트"}]}</script><script src="https://t1.kakaocdn.net/kakao_js_sdk/2.7.6/kakao.min.js" crossorigin="anonymous" async></script><script>
+const D = JSON.parse(document.getElementById('data').textContent);
+const ol = document.querySelector('ol'), N = D.items.length;
+const DAY = D.day || D.date.slice(0, 10), STORE = D.store || '';  // STORE: 구글 시트 Apps Script 웹 앱 주소 (없으면 이 기기에만 저장)
+const params = new URLSearchParams(location.search), pick = params.get('pick');
+// 카톡 메시지의 기사 링크는 이 페이지를 거쳐 원문으로 보낸다 — 카카오는 앱에 등록되지 않은 도메인 링크를
+// 등록 도메인 첫 화면으로 바꿔 버리기 때문 (?go=번호 는 오늘 목록의 기사, ?u=주소 는 직접 추가한 기사)
+const goTo = params.has('go') ? (D.items[+params.get('go')] || {}).u : params.get('u');
+if (goTo && /^https?:\/\//.test(goTo)) { document.documentElement.style.display = 'none'; location.replace(goTo); }
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const host = u => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch (e) { return ''; } };
+const ls = { get: (k, d) => { try { const v = localStorage.getItem(k); return v === null ? d : JSON.parse(v); } catch (e) { return d; } },
+  set: (k, v) => { try { v === null ? localStorage.removeItem(k) : localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} } };
+const LOCAL = 'added:' + D.date, PW = 'store-key';
+// 고르던 기사 — 기사를 열어 보고 돌아와도(페이지가 새로 열려도) 체크가 남게 이 기기에 저장. 같은 날·같은 목록일 때만 되살린다
+const SEL = 'sel:' + DAY, SIG = N + '|' + (D.items[0] || {}).u;
+const b64u = buf => btoa(String.fromCharCode(...buf)).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+const unb64u = s => Uint8Array.from(atob(s.replace(/-/g, '+').replace(/_/g, '/')), c => c.charCodeAt(0));
+const pipe = (data, tr) => new Response(new Blob([data]).stream().pipeThrough(tr));
+const deflate = async s => b64u(new Uint8Array(await pipe(s, new CompressionStream('deflate-raw')).arrayBuffer()));
+const inflate = s => pipe(unb64u(s), new DecompressionStream('deflate-raw')).text();
+// 카카오 메시지 크기 제한 — 실측: 템플릿 JSON이 UTF-8로 약 3,600바이트를 넘으면 거절된다 (통과 최대 3,578 / 거절 최소 3,743)
+const MAX_MSG = 3600;
+
+// 저장소: 구글 시트(Apps Script). GET ?date= 로 그날 추가 기사, POST {key,date,items|del} 로 추가·삭제
+const api = async body => {
+  const r = await fetch(body ? STORE : STORE + '?date=' + DAY, body
+    ? { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify({ ...body, date: DAY }) } : {});
+  const j = await r.json();
+  if (!j.ok) throw new Error(j.error || 'error');
+  return j.items.map(a => ({ id: String(a.id), t: a.t, u: a.u, s: a.s || host(a.u) }));
+};
+
+// 직접 추가한 기사 — 저장소가 있으면 구글 시트, 없으면 이 기기 브라우저(날짜별)에 저장. 각 기사는 고유 id를 가진다
+let extra = [];
+const items = () => D.items.concat(extra);
+const keyOf = i => i < N ? String(i) : 'x' + extra[i - N].id;  // 고른 기사 표시: 오늘 목록은 번호, 추가 기사는 x+id
+const lis = () => [...ol.children];
+const renumber = () => lis().forEach((li, i) => { li.querySelector('.no').textContent = i + 1; });
+const renderExtra = (list, removable) => {
+  extra = list.filter((a, i) => list.findIndex(x => x.u === a.u) === i);  // 같은 주소는 하나만
+  ol.querySelectorAll('li.added').forEach(li => li.remove());
+  extra.forEach(a => {
+    const li = document.createElement('li'); li.className = 'added';
+    li.innerHTML = '<input type="checkbox" class="pick" aria-label="공유할 기사 선택"><span class="ord"></span><span class="no"></span><div>'
+      + '<a href="' + esc(a.u) + '">' + esc(a.t) + '</a><span class="m">' + esc(a.s || host(a.u)) + ' · 직접 추가</span></div>'
+      + (removable ? '<button type="button" class="del" aria-label="추가한 기사 지우기">✕</button>' : '');
+    ol.appendChild(li);
+  });
+  renumber();
+};
+
+const showPicked = async () => {  // 공유받은 사람이 보는 화면: 고른 기사만, 고른 순서대로
+  const toks = pick.split(',');
+  let list = [];
+  try {
+    if (toks.some(t => t[0] === 'x') && STORE) list = await api();         // 추가 기사는 구글 시트에서
+    else if (params.get('z') || params.get('add')) {                       // 저장소 이전의 옛 링크: 주소에 실려 온 기사
+      const raw = params.get('z') ? await inflate(params.get('z')) : new TextDecoder().decode(unb64u(params.get('add')));
+      list = JSON.parse(raw).map(([t, u, s, id], k) => ({ id: id || 'z' + k, t, u, s: s || host(u) }));
+    }
+  } catch (e) { list = []; }
+  renderExtra(list, false);
+  const all = lis(), byTok = {};
+  all.forEach((li, i) => { byTok[keyOf(i)] = li; });
+  list.forEach((a, k) => { byTok[String(N + k)] = byTok['x' + a.id]; });  // 옛 링크는 추가 기사를 N+순번으로 가리킨다
+  document.body.classList.add('view');
+  all.forEach(li => li.remove());
+  toks.forEach(t => byTok[t] && ol.appendChild(byTok[t]));
+  renumber();
+  document.querySelector('h1').textContent = '🔐 정보보안 브리핑';
+  document.querySelector('header p').textContent = D.date;
+  document.documentElement.classList.remove('picking');
+};
+
+const btn = document.querySelector('.bar .share'), cnt = document.querySelector('.bar span');
+let sel = [];  // 고른 순서(기사 표시 키) — 빼면 뒤의 것들이 당겨지고, 새로 고른 건 맨 뒤
+if (!pick) { const saved = ls.get(SEL, null); if (saved && saved.sig === SIG) sel = saved.sel; }
+let ready = !STORE;  // 추가 기사를 불러오기 전엔 저장된 x… 표시를 지우지 않는다
+const sync = () => {
+  const keys = lis().map((li, i) => keyOf(i));
+  if (ready) sel = sel.filter(k => keys.includes(k));
+  lis().forEach((li, i) => {
+    const k = sel.indexOf(keys[i]);
+    li.classList.toggle('on', k >= 0);
+    li.querySelector('.pick').checked = k >= 0;
+    li.querySelector('.ord').textContent = k >= 0 ? k + 1 : '';
+  });
+  cnt.textContent = sel.length + '개 선택'; btn.disabled = !sel.length;
+  if (!pick) ls.set(SEL, { sig: SIG, sel });
+  buildLink();
+};
+const idxOf = k => k[0] === 'x' ? N + extra.findIndex(a => 'x' + a.id === k) : +k;
+// 공유 링크는 고를 때마다 미리 만들어 둔다 (압축이 비동기라 버튼을 누른 순간에 만들면 카톡 전환이 막힐 수 있다)
+// 저장소가 있으면 링크엔 표시 키만 — 몇 개를 골라도 짧다. 없으면 추가 기사 내용을 압축해 z= 에 싣는다
+let link = null, linkSeq = 0;
+const buildLink = async () => {
+  const seq = ++linkSeq, ex = sel.filter(k => k[0] === 'x').map(k => extra[idxOf(k) - N]);
+  let page = location.origin + location.pathname + '?pick=' + sel.join(',');  // 쉼표는 그대로 — 링크가 짧을수록 좋다
+  link = null;
+  if (ex.length && !STORE) page += '&z=' + await deflate(JSON.stringify(ex.map(a => [a.t, a.u, a.s, a.id])));
+  if (seq === linkSeq) link = { page, extra: ex.length };
+};
+ol.addEventListener('change', e => {
+  if (!e.target.classList.contains('pick')) return;
+  const k = keyOf(lis().indexOf(e.target.closest('li')));
+  sel = sel.filter(x => x !== k);
+  if (e.target.checked) sel.push(k);
+  sync();
+});
+ol.addEventListener('click', async e => {
+  if (!e.target.classList.contains('del')) return;
+  const a = extra[lis().indexOf(e.target.closest('li')) - N];
+  if (STORE) {
+    e.target.disabled = true;
+    try { renderExtra(await api({ key: ls.get(PW, ''), del: a.id }), true); }
+    catch (x) { e.target.disabled = false; return alert(x.message === 'password' ? '비밀번호가 맞지 않아 지우지 못했어요' : '지우지 못했어요 — 잠시 후 다시 해 주세요'); }
+  } else { renderExtra(extra.filter(x => x !== a), true); ls.set(LOCAL, extra); }
+  sync();
+});
+
+// 붙여넣은 목록 인식: "1. 「제목」 (출처)" 다음 줄 "https://…" 가 기본, "1. 제목 - https://…", "[제목](https://…)" 도 된다
+const clean = t => t.replace(/\*\*/g, '').replace(/^\s*(\d+\s*[.)]|[-*•]|\[\d+\])\s*/, '')
+  .replace(/^(제목|title)\s*[:：]\s*/i, '').replace(/(url|링크|주소|원문)\s*[:：]?\s*$/i, '')
+  .replace(/^[\s:|\-–—·<(]+|[\s:|\-–—·<(]+$/g, '').trim();
+const head = line => {  // 제목 줄 → { t, s }  「」나 『』로 감싼 제목 뒤 (출처)는 출처로
+  const q = line.match(/[「『“"]([^」』”"]+)[」』”"]\s*(?:[(（]([^)）]+)[)）])?/);
+  return q ? { t: q[1].trim(), s: (q[2] || '').trim() } : { t: clean(line), s: '' };
+};
+const parse = text => {
+  const out = []; let title = null;
+  for (const line of text.split(/\r?\n/).map(l => l.trim()).filter(Boolean)) {
+    const md = line.match(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/);
+    const m = md ? null : line.match(/https?:\/\/[^\s<>()\[\]"'」]+/);
+    if (md || m) {
+      const u = md ? md[2] : m[0].replace(/[.,;]+$/, '');
+      const before = md ? null : line.slice(0, m.index).replace(/(url|링크|주소|원문)\s*[:：]?\s*$/i, '').trim();
+      const h = md ? { t: clean(md[1]), s: '' } : before && clean(before) ? head(before) : title || { t: '', s: '' };
+      if (h.t) out.push({ t: h.t, u, s: h.s || host(u) });
+      title = null;
+    } else if (/^\s*(\d+\s*[.)]|\[\d+\])/.test(line) || !title) title = head(line);
+  }
+  return out;
+};
+
+const dlg = document.querySelector('.dlg'), ta = dlg.querySelector('textarea'), msg = dlg.querySelector('.msg');
+const pw = dlg.querySelector('.pw'), ok = dlg.querySelector('.ok');
+document.querySelector('.bar .add').addEventListener('click', () => {
+  msg.textContent = ''; pw.hidden = !STORE || !!ls.get(PW, ''); dlg.hidden = false; ta.focus();
+});
+dlg.querySelector('.cancel').addEventListener('click', () => { dlg.hidden = true; });
+ok.addEventListener('click', async () => {
+  const got = parse(ta.value), seen = new Set(items().map(a => a.u)), fresh = [];
+  got.forEach(a => { if (!seen.has(a.u)) { seen.add(a.u); fresh.push(a); } });
+  if (!fresh.length) { msg.textContent = got.length ? '이미 목록에 있는 기사입니다' : '제목과 주소(https://…)를 찾지 못했습니다'; return; }
+  const before = new Set(extra.map(a => a.id));
+  if (STORE) {
+    const key = pw.hidden ? ls.get(PW, '') : pw.value.trim();
+    if (!key) { pw.hidden = false; msg.textContent = '비밀번호를 넣어 주세요 (처음 한 번만)'; return; }
+    ok.disabled = true; msg.textContent = '저장 중…';
+    try {
+      renderExtra(await api({ key, items: ls.get(LOCAL, []).concat(fresh) }), true);  // 저장소 이전에 이 기기에 넣어 둔 기사도 함께 올린다
+      ls.set(PW, key); ls.set(LOCAL, null);
+    } catch (x) {
+      ok.disabled = false;
+      if (x.message === 'password') { ls.set(PW, null); pw.hidden = false; msg.textContent = '비밀번호가 맞지 않아요'; }
+      else msg.textContent = '저장하지 못했어요 — 잠시 후 다시 해 주세요';
+      return;
+    }
+    ok.disabled = false;
+  } else {
+    renderExtra(extra.concat(fresh.map((a, k) => ({ ...a, id: Date.now().toString(36) + k }))), true);
+    ls.set(LOCAL, extra);
+  }
+  sync();
+  ta.value = ''; dlg.hidden = true;
+  const first = lis().find((li, i) => i >= N && !before.has(extra[i - N].id));
+  if (first) first.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  if (got.length > fresh.length) alert(fresh.length + '건 추가 (이미 있는 ' + (got.length - fresh.length) + '건 제외)');
+});
+
+const L = u => ({ webUrl: u, mobileWebUrl: u });
+const base = location.origin + location.pathname;
+// 주소 안의 주소는 꼭 필요한 글자(% & # +)만 바꿔 넣는다 — 전부 인코딩하면 길어져 메시지 크기 제한에 걸린다
+const via = i => base + (i < N ? '?go=' + i : '?u=' + items()[i].u.replace(/[%&#+]/g, c => '%' + c.charCodeAt(0).toString(16).toUpperCase()));
+btn.addEventListener('click', () => {
+  if (!window.Kakao) return alert('카카오 SDK를 불러오지 못했습니다');
+  if (!link) return alert('공유 준비 중입니다. 다시 눌러 주세요');
+  if (!Kakao.isInitialized()) Kakao.init(D.key);
+  const all = items(), idx = sel.map(idxOf);
+  if (idx.length === 1) {
+    return Kakao.Share.sendDefault({ objectType: 'text', text: '🔐 ' + all[idx[0]].t + '\n' + all[idx[0]].s,
+      link: L(via(idx[0])), buttonTitle: '기사 보기' });
+  }
+  const tpl = {
+    objectType: 'list',
+    headerTitle: D.title,
+    // 추가 기사를 주소에 싣는 경우(저장소 없음) 머리말까지 그 링크를 넣으면 크기 제한에 걸리기 쉬워 오늘 전체 목록으로
+    headerLink: L(link.page.length > 300 ? base : link.page),
+    contents: idx.slice(0, 3).map(i => ({ title: all[i].t, description: all[i].s, link: L(via(i)) })),
+    buttons: [{ title: '전체 보기', link: L(link.page) }],
+  };
+  if (new TextEncoder().encode(JSON.stringify(tpl)).length > MAX_MSG)
+    return alert('카카오 메시지 크기 제한을 넘어 공유할 수 없어요.\n'
+      + '직접 추가한 기사(지금 ' + link.extra + '건)를 몇 개 빼고 다시 공유해 주세요.');
+  Kakao.Share.sendDefault(tpl);
+});
+
+if (pick) showPicked().catch(() => document.documentElement.classList.remove('picking'));
+else {
+  renderExtra(STORE ? [] : ls.get(LOCAL, []).map((a, k) => ({ ...a, id: a.id || "l" + k })), true);
+  sync();
+  if (STORE) api().then(list => {
+    ready = true; renderExtra(list, true); sync();
+    const left = ls.get(LOCAL, []), key = ls.get(PW, '');
+    if (left.length && key) api({ key, items: left }).then(l => { renderExtra(l, true); sync(); ls.set(LOCAL, null); }).catch(() => {});
+  }).catch(() => { ready = true; sync(); cnt.textContent = '추가 기사를 불러오지 못했어요'; });
+}
+</script></body></html>
